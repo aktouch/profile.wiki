@@ -1,16 +1,26 @@
 ★How I created this site <br>
 <モックの作成> <br>
-- 手書きで作成 <br>
+手書きで作成 <br>
 https://github.com/aktouch/profile/blob/master/%E3%83%A2%E3%83%83%E3%82%AF%E5%9B%B3.jpg <br>
-- figmaでブラッシュアップ <br>
+figmaでブラッシュアップ <br>
 https://www.figma.com/file/XULripmqsmvw7ZkFDMoG3f/profile_1?node-id=0%3A1 <br>
 
-参考ページ
-* > https://guuten.net/figma/
-* > https://chot.design/figma-beginner/9039108315c1/
+figma使い方参考ページ
+https://guuten.net/figma/ <br>
+https://chot.design/figma-beginner/9039108315c1/ <br>
 
-※参考：アイコン <br>
+※figmaアイコン <br>
 https://www.figma.com/file/QqzdieCpmy815ILDIIYR9o/Material-Design-Icons-(Copy)?node-id=1%3A10 <br>
+
+※fontawesome(フリーの画像アイコン) <br>
+https://fontawesome.com/icons?d=gallery <br>
+barsなど標準のアイコン多数。使い方↓　<br>
+https://saruwakakun.com/html-css/basic/font-awesome <br>
+
+<ビューの作成> <br>
+こちらのサンプルページ+figmaを参考に枠を作成 <br>
+https://github.com/aktouch/profile-sample <br>
+
 
 
 参考ページ<br>
