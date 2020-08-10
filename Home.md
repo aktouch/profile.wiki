@@ -1,4 +1,7 @@
-Welcome to the profile wiki!
+How I created this site <br>
+
+
+
 
 参考ページ<br>
 <相対パス><br>
