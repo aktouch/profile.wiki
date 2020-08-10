@@ -12,5 +12,5 @@ https://prog-8.com/docs/github-pages
 https://syncer.jp/how-to-create-responsive-web-design
 http://sisutemuenjinia.com/web-html-css/responsive.html
 
-・憲章を使ったレイアウト調整
+・検証を使ったレイアウト調整
 https://pecopla.net/web-column/how-to-responsive
