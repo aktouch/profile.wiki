@@ -44,3 +44,8 @@ http://sisutemuenjinia.com/web-html-css/responsive.html <br>
 
 検証を使ったレイアウト調整 <br>
 https://pecopla.net/web-column/how-to-responsive <br>
+<br>
+
+〜やりたかったができなかったこと〜 <br>
+* herokuでの公開(トライしたがわからず断念、、githubで公開) <br>
+* AWScloud9 ⇆ github ⇆ heroku の連携
