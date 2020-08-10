@@ -1,5 +1,5 @@
 ★How I created this site <br>
-<モックの作成> <br>
+◎モックの作成 <br>
 手書きで作成 <br>
 https://github.com/aktouch/profile/blob/master/%E3%83%A2%E3%83%83%E3%82%AF%E5%9B%B3.jpg <br>
 figmaでブラッシュアップ <br>
@@ -16,24 +16,30 @@ https://www.figma.com/file/QqzdieCpmy815ILDIIYR9o/Material-Design-Icons-(Copy)?n
 https://fontawesome.com/icons?d=gallery <br>
 barsなど標準のアイコン多数。使い方↓　<br>
 https://saruwakakun.com/html-css/basic/font-awesome <br>
+<br>
 
-<ビューの作成> <br>
-こちらのサンプルページ+figmaを参考に枠を作成 <br>
+◎ビューの作成 <br>
+こちらのサンプルページ+figmaを参考に枠を作成(html→cssの順) <br>
 https://github.com/aktouch/profile-sample <br>
+<br>
 
+◎ハンバーガーメニューの実装 <br>
+https://saruwakakun.com/html-css/reference/nav-drawer (主にこちらを参考に)<br>
+https://125naroom.com/web/2958 <br>
+https://tadtadya.com/html-css-how-to-drawer-menu/ <br>
+<br>
 
-
-参考ページ<br>
-<相対パス><br>
-https://neos21.hatenablog.com/entry/2019/09/18/080000 <br>
-
-<githubでの公開><br>
+◎githubでの公開 <br>
 https://prog-8.com/docs/github-pages <br>
 
-<レスポンシブ化参考サイト><br>
-・メディアクエリの設定<br>
+相対パス<br>
+https://neos21.hatenablog.com/entry/2019/09/18/080000 <br>
+<br>
+
+◎レスポンシブ化(PC,スマホ両対応)<br>
+メディアクエリの設定<br>
 https://syncer.jp/how-to-create-responsive-web-design <br>
 http://sisutemuenjinia.com/web-html-css/responsive.html <br>
 
-・検証を使ったレイアウト調整 <br>
+検証を使ったレイアウト調整 <br>
 https://pecopla.net/web-column/how-to-responsive <br>
