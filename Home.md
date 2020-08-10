@@ -5,7 +5,7 @@ https://github.com/aktouch/profile/blob/master/%E3%83%A2%E3%83%83%E3%82%AF%E5%9B
 figmaでブラッシュアップ <br>
 https://www.figma.com/file/XULripmqsmvw7ZkFDMoG3f/profile_1?node-id=0%3A1 <br>
 
-figma使い方参考ページ
+figma使い方参考ページ <br>
 https://guuten.net/figma/ <br>
 https://chot.design/figma-beginner/9039108315c1/ <br>
 
